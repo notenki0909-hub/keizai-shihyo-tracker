@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T09:47:23.427Z",
+ "generatedAt": "2026-11-30T19:41:08.282Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -90,6 +90,14 @@
     "kind": "detected",
     "prev": 101.9,
     "provisional": true
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10",
+    "value": 102.2,
+    "kind": "detected",
+    "prev": 103.9,
+    "provisional": true
    }
   ],
   "housing_starts": [
@@ -106,6 +114,13 @@
     "value": 59482,
     "kind": "detected",
     "prev": 62759
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10",
+    "value": 59542,
+    "kind": "detected",
+    "prev": 59482
    }
   ],
   "unemployment_rate": [
