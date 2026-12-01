@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:41:08.282Z",
+ "generatedAt": "2026-12-01T04:26:52.135Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -137,6 +137,13 @@
     "value": 2.4,
     "kind": "detected",
     "prev": 2.5
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10",
+    "value": 2.4,
+    "kind": "detected",
+    "prev": 2.4
    }
   ],
   "jobs_to_applicants_ratio": [
@@ -153,6 +160,13 @@
     "value": 1.19,
     "kind": "detected",
     "prev": 1.18
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10",
+    "value": 1.19,
+    "kind": "detected",
+    "prev": 1.19
    }
   ],
   "new_job_openings_ratio": [
@@ -169,6 +183,13 @@
     "value": 2.19,
     "kind": "detected",
     "prev": 2.06
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10",
+    "value": 2.09,
+    "kind": "detected",
+    "prev": 2.19
    }
   ],
   "monetary_base_yoy": [
