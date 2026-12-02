@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T04:26:52.135Z",
+ "generatedAt": "2026-12-02T03:24:17.311Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -206,6 +206,13 @@
     "value": -13.6,
     "kind": "detected",
     "prev": -15.2
+   },
+   {
+    "date": "2026-12-02",
+    "t": "2026-11",
+    "value": -13.4,
+    "kind": "detected",
+    "prev": -13.6
    }
   ],
   "coincident_ci": [

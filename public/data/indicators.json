@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:33:32.636Z",
+  "generatedAt": "2026-12-02T03:24:17.281Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,7 +174,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-01T17:33:32.640Z",
+    "generatedAt": "2026-12-02T03:24:17.284Z",
     "stats": {
       "total": 34,
       "improving": 10,
@@ -445,8 +445,8 @@
         "name": "マネタリーベース",
         "category": "金利",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-11-26",
-          "to": "2026-11-27"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -31009,7 +31009,7 @@
         }
       },
       "releaseSchedule": "日本銀行が対象月終了後、翌月初旬に公表。",
-      "nextRelease": "2026-12-07",
+      "nextRelease": "2027-01-07",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -31018,12 +31018,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": -13.6,
+          "t": "2026-11",
+          "value": -13.4,
           "provisional": false
         },
-        "changeFromPrev": 1.6,
-        "changeFromYearAgo": -5.8,
+        "changeFromPrev": 0.2,
+        "changeFromYearAgo": -4.9,
         "min": {
           "t": "2006-11",
           "value": -22.3
@@ -31032,7 +31032,7 @@
           "t": "2014-02",
           "value": 55.7
         },
-        "count": 535,
+        "count": 536,
         "start": "1982-04"
       },
       "points": [
@@ -33175,6 +33175,10 @@
         {
           "t": "2026-10",
           "value": -13.6
+        },
+        {
+          "t": "2026-11",
+          "value": -13.4
         }
       ]
     },
@@ -33256,7 +33260,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-02",
+      "nextRelease": "2026-12-03",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33265,12 +33269,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-27",
-          "value": 159.34,
+          "t": "2026-11-30",
+          "value": 159.63,
           "provisional": false
         },
-        "changeFromPrev": 0.17,
-        "changeFromYearAgo": 3.23,
+        "changeFromPrev": 0.29,
+        "changeFromYearAgo": 3.31,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33279,7 +33283,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2663,
+        "count": 2664,
         "start": "2016-01-04"
       },
       "points": [
@@ -43934,6 +43938,10 @@
         {
           "t": "2026-11-27",
           "value": 159.34
+        },
+        {
+          "t": "2026-11-30",
+          "value": 159.63
         }
       ]
     },
