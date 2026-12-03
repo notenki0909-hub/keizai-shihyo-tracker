@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T03:24:17.311Z",
+ "generatedAt": "2026-12-03T08:06:17.699Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -326,6 +326,13 @@
     "value": 13407.75,
     "kind": "detected",
     "prev": 6914.77
+   },
+   {
+    "date": "2026-12-03",
+    "t": "2026-11",
+    "value": -17062.09,
+    "kind": "detected",
+    "prev": 13407.75
    }
   ],
   "machinery_orders_mom": [
