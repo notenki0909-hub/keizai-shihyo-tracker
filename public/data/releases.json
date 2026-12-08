@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:07:32.948Z",
+ "generatedAt": "2026-12-08T03:21:25.414Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -257,6 +257,14 @@
     "kind": "detected",
     "prev": 1.6,
     "provisional": true
+   },
+   {
+    "date": "2026-12-08",
+    "t": "2026-10",
+    "value": 0.9,
+    "kind": "detected",
+    "prev": 2,
+    "provisional": true
    }
   ],
   "trade_balance": [
@@ -275,6 +283,14 @@
     "kind": "detected",
     "prev": -4852,
     "provisional": true
+   },
+   {
+    "date": "2026-12-08",
+    "t": "2026-10",
+    "value": -8963,
+    "kind": "detected",
+    "prev": -7019,
+    "provisional": true
    }
   ],
   "current_account": [
@@ -292,6 +308,14 @@
     "value": 18177,
     "kind": "detected",
     "prev": 29105,
+    "provisional": true
+   },
+   {
+    "date": "2026-12-08",
+    "t": "2026-10",
+    "value": 11834,
+    "kind": "detected",
+    "prev": 18177,
     "provisional": true
    }
   ],
@@ -318,6 +342,13 @@
     "value": -6.8,
     "kind": "detected",
     "prev": -3.1
+   },
+   {
+    "date": "2026-12-08",
+    "t": "2026-10",
+    "value": -1.4,
+    "kind": "detected",
+    "prev": -6.8
    }
   ],
   "foreign_investor_flow": [
