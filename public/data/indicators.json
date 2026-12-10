@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:35:31.603Z",
+  "generatedAt": "2026-12-10T04:53:50.099Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,7 +174,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-09T21:35:31.608Z",
+    "generatedAt": "2026-12-10T04:53:50.104Z",
     "stats": {
       "total": 34,
       "improving": 8,
@@ -400,8 +400,8 @@
         "name": "国内企業物価指数（PPI）",
         "category": "物価",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-04",
-          "to": "2026-12-07"
+          "from": "2026-12-07",
+          "to": "2026-12-08"
         }
       },
       {
@@ -6651,7 +6651,7 @@
         }
       },
       "releaseSchedule": "内閣府が対象月の翌々月上旬ごろ8:50に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -12796,7 +12796,7 @@
         }
       },
       "releaseSchedule": "日本銀行が対象月の翌月上旬（8営業日目ごろ）8:50に公表。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2027-01-12",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -12805,12 +12805,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 7.1,
+          "t": "2026-11",
+          "value": 7.7,
           "provisional": true
         },
         "changeFromPrev": 0.3,
-        "changeFromYearAgo": 4.3,
+        "changeFromYearAgo": 4.9,
         "min": {
           "t": "2009-08",
           "value": -8.5
@@ -12819,7 +12819,7 @@
           "t": "2022-12",
           "value": 10.6
         },
-        "count": 322,
+        "count": 323,
         "start": "2000-01"
       },
       "points": [
@@ -14101,15 +14101,19 @@
         },
         {
           "t": "2026-08",
-          "value": 7.6
+          "value": 7.7
         },
         {
           "t": "2026-09",
-          "value": 6.8
+          "value": 6.9
         },
         {
           "t": "2026-10",
-          "value": 7.1,
+          "value": 7.4
+        },
+        {
+          "t": "2026-11",
+          "value": 7.7,
           "provisional": true
         }
       ]
@@ -33287,7 +33291,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33296,12 +33300,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-07",
-          "value": 160.66,
+          "t": "2026-12-08",
+          "value": 160.53,
           "provisional": false
         },
-        "changeFromPrev": -0.28,
-        "changeFromYearAgo": 6.03,
+        "changeFromPrev": -0.13,
+        "changeFromYearAgo": 5.17,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33310,7 +33314,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2669,
+        "count": 2670,
         "start": "2016-01-04"
       },
       "points": [
@@ -43989,6 +43993,10 @@
         {
           "t": "2026-12-07",
           "value": 160.66
+        },
+        {
+          "t": "2026-12-08",
+          "value": 160.53
         }
       ]
     },
@@ -69868,7 +69876,7 @@
         }
       },
       "releaseSchedule": "内閣府が対象月の翌々月上旬ごろ8:50に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
