@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:38:02.595Z",
+  "generatedAt": "2026-12-15T02:32:11.921Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,15 +174,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-11T16:38:02.600Z",
+    "generatedAt": "2026-12-15T02:32:11.924Z",
     "stats": {
       "total": 34,
-      "improving": 8,
-      "worsening": 14,
+      "improving": 10,
+      "worsening": 12,
       "neutral": 12,
       "surpriseCount": 5
     },
-    "headline": "34指標中、改善傾向が8件、悪化傾向が14件、横ばい・中立が12件です。",
+    "headline": "34指標中、改善傾向が10件、悪化傾向が12件、横ばい・中立が12件です。",
     "improvingList": [
       {
         "id": "coincident_ci",
@@ -203,12 +203,30 @@
         }
       },
       {
+        "id": "nikkei225",
+        "name": "日経平均株価",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-11",
+          "to": "2026-12-14"
+        }
+      },
+      {
         "id": "tankan_large_mfg",
         "name": "日銀短観 業況判断DI（大企業・製造業）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
+        }
+      },
+      {
+        "id": "tankan_large_nonmfg",
+        "name": "日銀短観 業況判断DI（大企業・非製造業）",
+        "category": "景気",
+        "period": {
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       },
       {
@@ -234,8 +252,8 @@
         "name": "日銀短観 業況判断DI・先行き（大企業・製造業）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       },
       {
@@ -243,8 +261,8 @@
         "name": "日銀短観 業況判断DI・先行き（大企業・非製造業）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       },
       {
@@ -322,15 +340,6 @@
         }
       },
       {
-        "id": "nikkei225",
-        "name": "日経平均株価",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-10",
-          "to": "2026-12-11"
-        }
-      },
-      {
         "id": "topix",
         "name": "TOPIX（東証株価指数）",
         "category": "為替・市場",
@@ -346,15 +355,6 @@
         "period": {
           "from": "2026-10",
           "to": "2026-11"
-        }
-      },
-      {
-        "id": "tankan_large_nonmfg",
-        "name": "日銀短観 業況判断DI（大企業・非製造業）",
-        "category": "景気",
-        "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
         }
       },
       {
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-08",
-          "to": "2026-12-09"
+          "from": "2026-12-10",
+          "to": "2026-12-11"
         }
       },
       {
@@ -472,8 +472,8 @@
         "name": "日銀短観 設備投資計画（大企業・全産業・当年度）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       },
       {
@@ -501,8 +501,8 @@
         "name": "日銀短観 業況判断DI（大企業・製造業）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       },
       {
@@ -510,17 +510,8 @@
         "name": "日銀短観 業況判断DI・先行き（大企業・製造業）",
         "category": "景気",
         "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
-        }
-      },
-      {
-        "id": "tankan_large_nonmfg_outlook",
-        "name": "日銀短観 業況判断DI・先行き（大企業・非製造業）",
-        "category": "景気",
-        "period": {
-          "from": "2026 Q2",
-          "to": "2026 Q3"
+          "from": "2026 Q3",
+          "to": "2026 Q4"
         }
       }
     ],
@@ -541,6 +532,15 @@
         "period": {
           "from": "2026-08",
           "to": "2026-10"
+        }
+      },
+      {
+        "id": "nikkei225",
+        "name": "日経平均株価",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-01",
+          "to": "2026-12-14"
         }
       }
     ],
@@ -603,6 +603,12 @@
         "id": "nt_ratio",
         "name": "NT倍率（日経平均÷TOPIX）",
         "category": "為替・市場",
+        "period": null
+      },
+      {
+        "id": "tankan_large_nonmfg_outlook",
+        "name": "日銀短観 業況判断DI・先行き（大企業・非製造業）",
+        "category": "景気",
         "period": null
       },
       {
@@ -672,7 +678,7 @@
         "reference": {
           "label": "0＝「良い」と「悪い」が同数",
           "value": 0,
-          "current": 24
+          "current": 27
         }
       },
       {
@@ -682,7 +688,7 @@
         "reference": {
           "label": "0＝「良い」と「悪い」が同数",
           "value": 0,
-          "current": 35
+          "current": 36
         }
       },
       {
@@ -692,7 +698,7 @@
         "reference": {
           "label": "0＝「良い」と「悪い」が同数",
           "value": 0,
-          "current": 21
+          "current": 23
         }
       },
       {
@@ -702,7 +708,7 @@
         "reference": {
           "label": "0＝「良い」と「悪い」が同数",
           "value": 0,
-          "current": 30
+          "current": 31
         }
       }
     ],
@@ -950,10 +956,10 @@
         "id": "nikkei225",
         "name": "日経平均株価",
         "category": "為替・市場",
-        "z": -4.5,
-        "level": "high",
-        "detail": "非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-4.5）。",
-        "text": "日経平均株価で非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-4.5）。"
+        "z": 2.2,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=2.2）。",
+        "text": "日経平均株価でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=2.2）。"
       },
       {
         "id": "topix",
@@ -1102,16 +1108,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026 Q2",
-            "to": "2026 Q3"
+            "from": "2026 Q3",
+            "to": "2026 Q4"
           },
           "prior": {
-            "from": "2025 Q4",
-            "to": "2026 Q1"
+            "from": "2026 Q1",
+            "to": "2026 Q2"
           }
         },
-        "detail": "直近（2026 Q2〜2026 Q3）の傾向が、その前（2025 Q4〜2026 Q1）から悪化方向に転じました（転換点を通過）。",
-        "text": "日銀短観 業況判断DI（大企業・非製造業）は、直近（2026 Q2〜2026 Q3）の傾向が、その前（2025 Q4〜2026 Q1）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026 Q3〜2026 Q4）の傾向が、その前（2026 Q1〜2026 Q2）から悪化方向に転じました（転換点を通過）。",
+        "text": "日銀短観 業況判断DI（大企業・非製造業）は、直近（2026 Q3〜2026 Q4）の傾向が、その前（2026 Q1〜2026 Q2）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "economy_watchers",
@@ -1272,26 +1278,6 @@
         },
         "detail": "直近（2026-09〜2026-11）は悪化方向ですが、その前（2026-06〜2026-08）と比べて勢いが37%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。",
         "text": "海外投資家 売買動向（東証プライム）は直近（2026-09〜2026-11）悪化方向ですが、その前（2026-06〜2026-08）と比べて勢いが37%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。"
-      },
-      {
-        "id": "nikkei225",
-        "name": "日経平均株価",
-        "category": "為替・市場",
-        "favorable": false,
-        "flipped": false,
-        "proximity": 46,
-        "period": {
-          "recent": {
-            "from": "2026-11-30",
-            "to": "2026-12-11"
-          },
-          "prior": {
-            "from": "2026-11-13",
-            "to": "2026-11-27"
-          }
-        },
-        "detail": "直近（2026-11-30〜2026-12-11）は悪化方向ですが、その前（2026-11-13〜2026-11-27）と比べて勢いが54%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。",
-        "text": "日経平均株価は直近（2026-11-30〜2026-12-11）悪化方向ですが、その前（2026-11-13〜2026-11-27）と比べて勢いが54%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。"
       },
       {
         "id": "trade_balance",
@@ -4225,11 +4211,11 @@
       "summary": {
         "latest": {
           "t": "2026-10",
-          "value": 102.2,
-          "provisional": true
+          "value": 102.4,
+          "provisional": false
         },
-        "changeFromPrev": -1.7,
-        "changeFromYearAgo": 0.6,
+        "changeFromPrev": -1.5,
+        "changeFromYearAgo": 0.8,
         "min": {
           "t": "1978-02",
           "value": 69
@@ -6584,8 +6570,7 @@
         },
         {
           "t": "2026-10",
-          "value": 102.2,
-          "provisional": true
+          "value": 102.4
         }
       ]
     },
@@ -6660,7 +6645,7 @@
         }
       },
       "releaseSchedule": "内閣府が対象月の翌々月上旬ごろ8:50に公表。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2026-12-16",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -33300,7 +33285,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2026-12-16",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33309,12 +33294,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-09",
-          "value": 161.22,
+          "t": "2026-12-11",
+          "value": 161.24,
           "provisional": false
         },
-        "changeFromPrev": 0.69,
-        "changeFromYearAgo": 5.02,
+        "changeFromPrev": 0.17,
+        "changeFromYearAgo": 5.19,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33323,7 +33308,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2671,
+        "count": 2673,
         "start": "2016-01-04"
       },
       "points": [
@@ -44010,6 +43995,14 @@
         {
           "t": "2026-12-09",
           "value": 161.22
+        },
+        {
+          "t": "2026-12-10",
+          "value": 161.07
+        },
+        {
+          "t": "2026-12-11",
+          "value": 161.24
         }
       ]
     },
@@ -44082,7 +44075,7 @@
         }
       },
       "releaseSchedule": "取引時間中は常時更新。日次終値を翌営業日にかけてFRED経由で取得・反映。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2026-12-15",
       "nextReleaseKind": "official",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
@@ -44091,12 +44084,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-11",
-          "value": 57564.61,
+          "t": "2026-12-14",
+          "value": 58683.56,
           "provisional": false
         },
-        "changeFromPrev": -2249.43,
-        "changeFromYearAgo": 7415.79,
+        "changeFromPrev": 1118.95,
+        "changeFromYearAgo": 7847.01,
         "min": {
           "t": "2016-06-24",
           "value": 14952.02
@@ -44105,7 +44098,7 @@
           "t": "2026-06-25",
           "value": 72366.34
         },
-        "count": 2673,
+        "count": 2674,
         "start": "2016-01-04"
       },
       "points": [
@@ -54800,6 +54793,10 @@
         {
           "t": "2026-12-11",
           "value": 57564.61
+        },
+        {
+          "t": "2026-12-14",
+          "value": 58683.56
         }
       ]
     },
@@ -56858,7 +56855,7 @@
         }
       },
       "releaseSchedule": "日本銀行が年4回、3・6・9月調査は翌月1日ごろ（4月・7月・10月）、12月調査は12月中旬に公表。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2027-04-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -56867,12 +56864,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026 Q3",
-          "value": 24,
+          "t": "2026 Q4",
+          "value": 27,
           "provisional": false
         },
-        "changeFromPrev": 2,
-        "changeFromYearAgo": 10,
+        "changeFromPrev": 3,
+        "changeFromYearAgo": 12,
         "min": {
           "t": "2009 Q1",
           "value": -58
@@ -56881,7 +56878,7 @@
           "t": "1990 Q1",
           "value": 43
         },
-        "count": 147,
+        "count": 148,
         "start": "1990 Q1"
       },
       "points": [
@@ -57472,6 +57469,10 @@
         {
           "t": "2026 Q3",
           "value": 24
+        },
+        {
+          "t": "2026 Q4",
+          "value": 27
         }
       ]
     },
@@ -57555,7 +57556,7 @@
         }
       },
       "releaseSchedule": "日本銀行が年4回、3・6・9月調査は翌月1日ごろ（4月・7月・10月）、12月調査は12月中旬に公表。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2027-04-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -57564,12 +57565,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026 Q3",
-          "value": 35,
+          "t": "2026 Q4",
+          "value": 36,
           "provisional": false
         },
-        "changeFromPrev": -2,
-        "changeFromYearAgo": 1,
+        "changeFromPrev": 1,
+        "changeFromYearAgo": 2,
         "min": {
           "t": "1998 Q4",
           "value": -41
@@ -57578,7 +57579,7 @@
           "t": "1990 Q3",
           "value": 57
         },
-        "count": 147,
+        "count": 148,
         "start": "1990 Q1"
       },
       "points": [
@@ -58169,6 +58170,10 @@
         {
           "t": "2026 Q3",
           "value": 35
+        },
+        {
+          "t": "2026 Q4",
+          "value": 36
         }
       ]
     },
@@ -62614,7 +62619,7 @@
         }
       },
       "releaseSchedule": "日本銀行が年4回、3・6・9月調査は翌月1日ごろ（4月・7月・10月）、12月調査は12月中旬に公表（実績と同時）。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2027-04-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -62623,12 +62628,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026 Q3",
-          "value": 21,
+          "t": "2026 Q4",
+          "value": 23,
           "provisional": false
         },
-        "changeFromPrev": 4,
-        "changeFromYearAgo": 9,
+        "changeFromPrev": 2,
+        "changeFromYearAgo": 8,
         "min": {
           "t": "2009 Q1",
           "value": -51
@@ -62637,7 +62642,7 @@
           "t": "1990 Q1",
           "value": 38
         },
-        "count": 147,
+        "count": 148,
         "start": "1990 Q1"
       },
       "points": [
@@ -63228,6 +63233,10 @@
         {
           "t": "2026 Q3",
           "value": 21
+        },
+        {
+          "t": "2026 Q4",
+          "value": 23
         }
       ]
     },
@@ -63307,7 +63316,7 @@
         }
       },
       "releaseSchedule": "日本銀行が年4回、3・6・9月調査は翌月1日ごろ（4月・7月・10月）、12月調査は12月中旬に公表（実績と同時）。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2027-04-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -63316,12 +63325,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026 Q3",
-          "value": 30,
+          "t": "2026 Q4",
+          "value": 31,
           "provisional": false
         },
-        "changeFromPrev": 2,
-        "changeFromYearAgo": 2,
+        "changeFromPrev": 1,
+        "changeFromYearAgo": 3,
         "min": {
           "t": "1998 Q4",
           "value": -36
@@ -63330,7 +63339,7 @@
           "t": "1990 Q3",
           "value": 51
         },
-        "count": 147,
+        "count": 148,
         "start": "1990 Q1"
       },
       "points": [
@@ -63921,6 +63930,10 @@
         {
           "t": "2026 Q3",
           "value": 30
+        },
+        {
+          "t": "2026 Q4",
+          "value": 31
         }
       ]
     },
@@ -63999,7 +64012,7 @@
       },
       "noSurprise": true,
       "releaseSchedule": "日本銀行が年4回、3・6・9月調査は翌月1日ごろ（4月・7月・10月）、12月調査は12月中旬に公表。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2027-04-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -64008,11 +64021,11 @@
       },
       "summary": {
         "latest": {
-          "t": "2026 Q3",
-          "value": 11.3,
+          "t": "2026 Q4",
+          "value": 11.4,
           "provisional": false
         },
-        "changeFromPrev": -0.2,
+        "changeFromPrev": 0.1,
         "changeFromYearAgo": -1.2,
         "min": {
           "t": "2009 Q4",
@@ -64022,7 +64035,7 @@
           "t": "2022 Q3",
           "value": 21.5
         },
-        "count": 147,
+        "count": 148,
         "start": "1990 Q1"
       },
       "points": [
@@ -64613,6 +64626,10 @@
         {
           "t": "2026 Q3",
           "value": 11.3
+        },
+        {
+          "t": "2026 Q4",
+          "value": 11.4
         }
       ]
     },
@@ -69897,7 +69914,7 @@
         }
       },
       "releaseSchedule": "内閣府が対象月の翌々月上旬ごろ8:50に公表。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2026-12-16",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",

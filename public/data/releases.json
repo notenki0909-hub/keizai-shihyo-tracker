@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:53:50.145Z",
+ "generatedAt": "2026-12-15T02:32:11.947Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -473,6 +473,51 @@
     "value": -0.1,
     "kind": "detected",
     "prev": 1.7
+   }
+  ],
+  "tankan_large_mfg": [
+   {
+    "date": "2026-12-15",
+    "t": "2026 Q4",
+    "value": 27,
+    "kind": "detected",
+    "prev": 24
+   }
+  ],
+  "tankan_large_nonmfg": [
+   {
+    "date": "2026-12-15",
+    "t": "2026 Q4",
+    "value": 36,
+    "kind": "detected",
+    "prev": 35
+   }
+  ],
+  "tankan_large_mfg_outlook": [
+   {
+    "date": "2026-12-15",
+    "t": "2026 Q4",
+    "value": 23,
+    "kind": "detected",
+    "prev": 21
+   }
+  ],
+  "tankan_large_nonmfg_outlook": [
+   {
+    "date": "2026-12-15",
+    "t": "2026 Q4",
+    "value": 31,
+    "kind": "detected",
+    "prev": 30
+   }
+  ],
+  "tankan_capex_large_all": [
+   {
+    "date": "2026-12-15",
+    "t": "2026 Q4",
+    "value": 11.4,
+    "kind": "detected",
+    "prev": 11.3
    }
   ]
  }
