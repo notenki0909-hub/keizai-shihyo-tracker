@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:35:41.695Z",
+  "generatedAt": "2026-12-16T06:54:03.656Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,15 +174,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-16T02:35:41.701Z",
+    "generatedAt": "2026-12-16T06:54:03.659Z",
     "stats": {
       "total": 34,
-      "improving": 11,
-      "worsening": 11,
+      "improving": 12,
+      "worsening": 10,
       "neutral": 12,
       "surpriseCount": 4
     },
-    "headline": "34指標中、改善傾向が11件、悪化傾向が11件、横ばい・中立が12件です。",
+    "headline": "34指標中、改善傾向が12件、悪化傾向が10件、横ばい・中立が12件です。",
     "improvingList": [
       {
         "id": "coincident_ci",
@@ -241,6 +241,15 @@
       {
         "id": "household_spending_yoy",
         "name": "家計調査 実質消費支出（二人以上の世帯・前年同月比）",
+        "category": "景気",
+        "period": {
+          "from": "2026-09",
+          "to": "2026-10"
+        }
+      },
+      {
+        "id": "tertiary_industry_activity",
+        "name": "第3次産業活動指数（季節調整値）",
         "category": "景気",
         "period": {
           "from": "2026-09",
@@ -373,15 +382,6 @@
         "period": {
           "from": "2026-09",
           "to": "2026-10"
-        }
-      },
-      {
-        "id": "tertiary_industry_activity",
-        "name": "第3次産業活動指数（季節調整値）",
-        "category": "景気",
-        "period": {
-          "from": "2026-08",
-          "to": "2026-09"
         }
       }
     ],
@@ -1183,16 +1183,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-07",
-            "to": "2026-09"
+            "from": "2026-08",
+            "to": "2026-10"
           },
           "prior": {
-            "from": "2026-04",
-            "to": "2026-06"
+            "from": "2026-05",
+            "to": "2026-07"
           }
         },
-        "detail": "直近（2026-07〜2026-09）の傾向が、その前（2026-04〜2026-06）から悪化方向に転じました（転換点を通過）。",
-        "text": "第3次産業活動指数（季節調整値）は、直近（2026-07〜2026-09）の傾向が、その前（2026-04〜2026-06）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から悪化方向に転じました（転換点を通過）。",
+        "text": "第3次産業活動指数（季節調整値）は、直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "trade_balance_customs",
@@ -61620,7 +61620,7 @@
         }
       },
       "releaseSchedule": "経済産業省が対象月の翌々月中旬ごろに公表。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": "2027-01-14",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -61629,12 +61629,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-09",
-          "value": 105.7,
+          "t": "2026-10",
+          "value": 106.8,
           "provisional": true
         },
-        "changeFromPrev": -0.5,
-        "changeFromYearAgo": 0.6,
+        "changeFromPrev": 1.2,
+        "changeFromYearAgo": 1,
         "min": {
           "t": "2020-05",
           "value": 87.1
@@ -61643,7 +61643,7 @@
           "t": "2019-09",
           "value": 107.6
         },
-        "count": 225,
+        "count": 226,
         "start": "2008-01"
       },
       "points": [
@@ -62545,7 +62545,11 @@
         },
         {
           "t": "2026-09",
-          "value": 105.7,
+          "value": 105.6
+        },
+        {
+          "t": "2026-10",
+          "value": 106.8,
           "provisional": true
         }
       ]
