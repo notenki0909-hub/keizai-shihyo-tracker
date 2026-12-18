@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:54:03.695Z",
+ "generatedAt": "2026-12-18T06:50:17.525Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -87,6 +87,13 @@
     "value": 2.2,
     "kind": "detected",
     "prev": 2.1
+   },
+   {
+    "date": "2026-12-18",
+    "t": "2026-11",
+    "value": 2.6,
+    "kind": "detected",
+    "prev": 2.2
    }
   ],
   "industrial_production": [
@@ -452,6 +459,13 @@
     "value": 2.3,
     "kind": "detected",
     "prev": 2.1
+   },
+   {
+    "date": "2026-12-18",
+    "t": "2026-11",
+    "value": 2.5,
+    "kind": "detected",
+    "prev": 2.3
    }
   ],
   "cpi_corecore_yoy": [
@@ -468,6 +482,13 @@
     "value": 2.2,
     "kind": "detected",
     "prev": 2.4
+   },
+   {
+    "date": "2026-12-18",
+    "t": "2026-11",
+    "value": 2.2,
+    "kind": "detected",
+    "prev": 2.2
    }
   ],
   "trade_balance_customs": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:41:21.614Z",
+  "generatedAt": "2026-12-18T06:50:17.477Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,7 +174,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-17T13:41:21.617Z",
+    "generatedAt": "2026-12-18T06:50:17.481Z",
     "stats": {
       "total": 34,
       "improving": 13,
@@ -391,8 +391,8 @@
         "name": "コアCPI（生鮮食品除く総合）",
         "category": "物価",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-14",
-          "to": "2026-12-15"
+          "from": "2026-12-15",
+          "to": "2026-12-16"
         }
       },
       {
@@ -481,8 +481,8 @@
         "name": "消費者物価指数（総合・前年同月比）",
         "category": "物価",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -490,8 +490,8 @@
         "name": "コアコアCPI（生鮮食品及びエネルギーを除く総合）",
         "category": "物価",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       }
     ],
@@ -10008,7 +10008,7 @@
         }
       },
       "releaseSchedule": "総務省統計局が対象月の翌月中旬〜下旬に8:30発表（東京都区部の速報は対象月内に先行公表）。",
-      "nextRelease": "2026-12-21",
+      "nextRelease": "2027-01-20",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -10017,12 +10017,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 2.2,
+          "t": "2026-11",
+          "value": 2.6,
           "provisional": false
         },
-        "changeFromPrev": 0.1,
-        "changeFromYearAgo": -0.8,
+        "changeFromPrev": 0.4,
+        "changeFromYearAgo": -0.4,
         "min": {
           "t": "2009-08",
           "value": -2.4
@@ -10031,7 +10031,7 @@
           "t": "1974-10",
           "value": 24.7
         },
-        "count": 670,
+        "count": 671,
         "start": "1971-01"
       },
       "points": [
@@ -12714,6 +12714,10 @@
         {
           "t": "2026-10",
           "value": 2.2
+        },
+        {
+          "t": "2026-11",
+          "value": 2.6
         }
       ]
     },
@@ -33293,7 +33297,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-18",
+      "nextRelease": "2026-12-21",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33302,12 +33306,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-15",
-          "value": 161.86,
+          "t": "2026-12-16",
+          "value": 162.1,
           "provisional": false
         },
-        "changeFromPrev": 0.21,
-        "changeFromYearAgo": 6.6,
+        "changeFromPrev": 0.24,
+        "changeFromYearAgo": 7.21,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33316,7 +33320,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2675,
+        "count": 2676,
         "start": "2016-01-04"
       },
       "points": [
@@ -44019,6 +44023,10 @@
         {
           "t": "2026-12-15",
           "value": 161.86
+        },
+        {
+          "t": "2026-12-16",
+          "value": 162.1
         }
       ]
     },
@@ -67160,7 +67168,7 @@
         }
       },
       "releaseSchedule": "総務省統計局が対象月の翌月中旬〜下旬に8:30発表（東京都区部の速報は対象月内に先行公表）。",
-      "nextRelease": "2026-12-21",
+      "nextRelease": "2027-01-20",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -67169,12 +67177,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 2.3,
+          "t": "2026-11",
+          "value": 2.5,
           "provisional": false
         },
         "changeFromPrev": 0.2,
-        "changeFromYearAgo": -0.7,
+        "changeFromYearAgo": -0.4,
         "min": {
           "t": "2009-10",
           "value": -2.5
@@ -67183,7 +67191,7 @@
           "t": "1974-02",
           "value": 24.9
         },
-        "count": 670,
+        "count": 671,
         "start": "1971-01"
       },
       "points": [
@@ -69866,6 +69874,10 @@
         {
           "t": "2026-10",
           "value": 2.3
+        },
+        {
+          "t": "2026-11",
+          "value": 2.5
         }
       ]
     },
@@ -71100,7 +71112,7 @@
         }
       },
       "releaseSchedule": "総務省統計局が対象月の翌月中旬〜下旬に8:30発表（コアCPI・総合CPIと同時）。",
-      "nextRelease": "2026-12-21",
+      "nextRelease": "2027-01-20",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -71109,12 +71121,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
+          "t": "2026-11",
           "value": 2.2,
           "provisional": false
         },
-        "changeFromPrev": -0.2,
-        "changeFromYearAgo": -0.9,
+        "changeFromPrev": 0,
+        "changeFromYearAgo": -0.8,
         "min": {
           "t": "2010-05",
           "value": -1.7
@@ -71123,7 +71135,7 @@
           "t": "1974-10",
           "value": 23.9
         },
-        "count": 670,
+        "count": 671,
         "start": "1971-01"
       },
       "points": [
@@ -73805,6 +73817,10 @@
         },
         {
           "t": "2026-10",
+          "value": 2.2
+        },
+        {
+          "t": "2026-11",
           "value": 2.2
         }
       ]
