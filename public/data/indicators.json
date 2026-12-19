@@ -1,12 +1,22 @@
 {
-  "generatedAt": "2026-12-18T13:16:21.767Z",
+  "generatedAt": "2026-12-19T06:33:04.045Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
   "failures": [
     {
+      "id": "nikkei225",
+      "error": "HTTP 403",
+      "keptPrevious": true
+    },
+    {
       "id": "economy_watchers",
       "error": "HTTP 404",
+      "keptPrevious": true
+    },
+    {
+      "id": "consumer_confidence_jp",
+      "error": "HTTP 403",
       "keptPrevious": true
     }
   ],
@@ -174,7 +184,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-18T13:16:21.771Z",
+    "generatedAt": "2026-12-19T06:33:04.049Z",
     "stats": {
       "total": 34,
       "improving": 13,

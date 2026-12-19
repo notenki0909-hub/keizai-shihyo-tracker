@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:16:23.211Z",
+ "generatedAt": "2026-12-19T06:33:04.664Z",
  "source": "日本銀行の公式ページ（金融政策決定会合）",
  "eventCount": 71,
  "events": [
@@ -1503,7 +1503,7 @@
    "short": "日銀総裁会見",
    "subtitle": "12/17–12/18会合分。会見の記録は後日公表",
    "time": "",
-   "status": "scheduled",
+   "status": "done",
    "links": []
   },
   {
