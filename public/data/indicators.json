@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:31:47.496Z",
+  "generatedAt": "2026-12-23T07:25:59.676Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,7 +174,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-22T14:31:47.500Z",
+    "generatedAt": "2026-12-23T07:25:59.681Z",
     "stats": {
       "total": 34,
       "improving": 12,
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-17",
-          "to": "2026-12-18"
+          "from": "2026-12-18",
+          "to": "2026-12-21"
         }
       },
       {
@@ -658,7 +658,7 @@
         "reference": {
           "label": "0%＝実質増減の分岐",
           "value": 0,
-          "current": 0.9
+          "current": 0.7
         }
       },
       {
@@ -24199,11 +24199,11 @@
       "summary": {
         "latest": {
           "t": "2026-10",
-          "value": 0.9,
-          "provisional": true
+          "value": 0.7,
+          "provisional": false
         },
-        "changeFromPrev": -1.1,
-        "changeFromYearAgo": 1.7,
+        "changeFromPrev": -1.3,
+        "changeFromYearAgo": 1.5,
         "min": {
           "t": "2014-05",
           "value": -4.1
@@ -24878,8 +24878,7 @@
         },
         {
           "t": "2026-10",
-          "value": 0.9,
-          "provisional": true
+          "value": 0.7
         }
       ]
     },
@@ -33277,7 +33276,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": "2026-12-24",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33286,12 +33285,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-18",
-          "value": 161.14,
+          "t": "2026-12-21",
+          "value": 161.74,
           "provisional": false
         },
-        "changeFromPrev": -1.03,
-        "changeFromYearAgo": 5.21,
+        "changeFromPrev": 0.6,
+        "changeFromYearAgo": 5,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33300,7 +33299,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2678,
+        "count": 2679,
         "start": "2016-01-04"
       },
       "points": [
@@ -44015,6 +44014,10 @@
         {
           "t": "2026-12-18",
           "value": 161.14
+        },
+        {
+          "t": "2026-12-21",
+          "value": 161.74
         }
       ]
     },
@@ -64757,7 +64760,7 @@
         }
       },
       "releaseSchedule": "財務省が対象月の翌月中旬〜下旬（17〜22日ごろ）8:50に速報を公表。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": "2026-12-24",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "財務省 貿易統計",
