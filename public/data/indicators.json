@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:14:50.559Z",
+  "generatedAt": "2026-12-24T07:33:41.431Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,25 +174,16 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-23T14:14:50.562Z",
+    "generatedAt": "2026-12-24T07:33:41.435Z",
     "stats": {
       "total": 34,
-      "improving": 12,
+      "improving": 11,
       "worsening": 10,
-      "neutral": 12,
+      "neutral": 13,
       "surpriseCount": 5
     },
-    "headline": "34指標中、改善傾向が12件、悪化傾向が10件、横ばい・中立が12件です。",
+    "headline": "34指標中、改善傾向が11件、悪化傾向が10件、横ばい・中立が13件です。",
     "improvingList": [
-      {
-        "id": "coincident_ci",
-        "name": "景気動向指数 CI一致指数",
-        "category": "景気",
-        "period": {
-          "from": "2026-09",
-          "to": "2026-10"
-        }
-      },
       {
         "id": "machinery_orders",
         "name": "機械受注（船舶・電力除く民需）",
@@ -387,6 +378,15 @@
     ],
     "neutralList": [
       {
+        "id": "coincident_ci",
+        "name": "景気動向指数 CI一致指数",
+        "category": "景気",
+        "period": {
+          "from": "2026-09",
+          "to": "2026-10"
+        }
+      },
+      {
         "id": "cpi_core_yoy",
         "name": "コアCPI（生鮮食品除く総合）",
         "category": "物価",
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-18",
-          "to": "2026-12-21"
+          "from": "2026-12-21",
+          "to": "2026-12-22"
         }
       },
       {
@@ -2098,11 +2098,11 @@
       "summary": {
         "latest": {
           "t": "2026-10",
-          "value": 119.2,
-          "provisional": true
+          "value": 118.8,
+          "provisional": false
         },
-        "changeFromPrev": 0.4,
-        "changeFromYearAgo": 3.4,
+        "changeFromPrev": 0,
+        "changeFromYearAgo": 3,
         "min": {
           "t": "2009-03",
           "value": 83.5
@@ -4121,8 +4121,7 @@
         },
         {
           "t": "2026-10",
-          "value": 119.2,
-          "provisional": true
+          "value": 118.8
         }
       ]
     },
@@ -33296,7 +33295,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-24",
+      "nextRelease": "2026-12-25",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33305,12 +33304,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-21",
-          "value": 161.74,
+          "t": "2026-12-22",
+          "value": 161.53,
           "provisional": false
         },
-        "changeFromPrev": 0.6,
-        "changeFromYearAgo": 5,
+        "changeFromPrev": -0.21,
+        "changeFromYearAgo": 4.04,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33319,7 +33318,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2679,
+        "count": 2680,
         "start": "2016-01-04"
       },
       "points": [
@@ -44038,6 +44037,10 @@
         {
           "t": "2026-12-21",
           "value": 161.74
+        },
+        {
+          "t": "2026-12-22",
+          "value": 161.53
         }
       ]
     },
@@ -64784,7 +64787,7 @@
         }
       },
       "releaseSchedule": "財務省が対象月の翌月中旬〜下旬（17〜22日ごろ）8:50に速報を公表。",
-      "nextRelease": "2026-12-24",
+      "nextRelease": "2026-12-25",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "財務省 貿易統計",
