@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:17:23.695Z",
+  "generatedAt": "2026-12-25T07:47:29.327Z",
   "source": "統計ダッシュボード（e-Stat） https://dashboard.e-stat.go.jp/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 34,
@@ -174,15 +174,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-24T14:17:23.700Z",
+    "generatedAt": "2026-12-25T07:47:29.331Z",
     "stats": {
       "total": 34,
-      "improving": 12,
-      "worsening": 9,
-      "neutral": 13,
-      "surpriseCount": 4
+      "improving": 13,
+      "worsening": 10,
+      "neutral": 11,
+      "surpriseCount": 3
     },
-    "headline": "34指標中、改善傾向が12件、悪化傾向が9件、横ばい・中立が13件です。",
+    "headline": "34指標中、改善傾向が13件、悪化傾向が10件、横ばい・中立が11件です。",
     "improvingList": [
       {
         "id": "machinery_orders",
@@ -198,8 +198,26 @@
         "name": "新設住宅着工戸数",
         "category": "景気",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
+        }
+      },
+      {
+        "id": "jobs_to_applicants_ratio",
+        "name": "有効求人倍率",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-10",
+          "to": "2026-11"
+        }
+      },
+      {
+        "id": "new_job_openings_ratio",
+        "name": "新規求人倍率",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -275,15 +293,6 @@
         }
       },
       {
-        "id": "trade_balance_customs",
-        "name": "貿易収支（通関ベース）",
-        "category": "対外",
-        "period": {
-          "from": "2026-09",
-          "to": "2026-10"
-        }
-      },
-      {
         "id": "machinery_orders_mom",
         "name": "機械受注（船舶・電力除く民需・前月比）",
         "category": "景気",
@@ -313,12 +322,12 @@
         }
       },
       {
-        "id": "new_job_openings_ratio",
-        "name": "新規求人倍率",
+        "id": "unemployment_rate",
+        "name": "完全失業率",
         "category": "雇用・所得",
         "period": {
-          "from": "2026-09",
-          "to": "2026-10"
+          "from": "2026-10",
+          "to": "2026-11"
         }
       },
       {
@@ -374,6 +383,15 @@
           "from": "2026-09",
           "to": "2026-10"
         }
+      },
+      {
+        "id": "trade_balance_customs",
+        "name": "貿易収支（通関ベース）",
+        "category": "対外",
+        "period": {
+          "from": "2026-10",
+          "to": "2026-11"
+        }
       }
     ],
     "neutralList": [
@@ -402,24 +420,6 @@
         "period": {
           "from": "2026-10",
           "to": "2026-11"
-        }
-      },
-      {
-        "id": "unemployment_rate",
-        "name": "完全失業率",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-09",
-          "to": "2026-10"
-        }
-      },
-      {
-        "id": "jobs_to_applicants_ratio",
-        "name": "有効求人倍率",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-09",
-          "to": "2026-10"
         }
       },
       {
@@ -454,8 +454,8 @@
         "name": "ドル円レート",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-21",
-          "to": "2026-12-22"
+          "from": "2026-12-22",
+          "to": "2026-12-23"
         }
       },
       {
@@ -497,6 +497,15 @@
     ],
     "continuingImprovingList": [
       {
+        "id": "jobs_to_applicants_ratio",
+        "name": "有効求人倍率",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-09",
+          "to": "2026-11"
+        }
+      },
+      {
         "id": "tankan_large_mfg",
         "name": "日銀短観 業況判断DI（大企業・製造業）",
         "category": "景気",
@@ -517,12 +526,12 @@
     ],
     "continuingWorseningList": [
       {
-        "id": "new_job_openings_ratio",
-        "name": "新規求人倍率",
-        "category": "雇用・所得",
+        "id": "housing_starts",
+        "name": "新設住宅着工戸数",
+        "category": "景気",
         "period": {
-          "from": "2026-08",
-          "to": "2026-10"
+          "from": "2026-09",
+          "to": "2026-11"
         }
       },
       {
@@ -551,12 +560,6 @@
       {
         "id": "unemployment_rate",
         "name": "完全失業率",
-        "category": "雇用・所得",
-        "period": null
-      },
-      {
-        "id": "jobs_to_applicants_ratio",
-        "name": "有効求人倍率",
         "category": "雇用・所得",
         "period": null
       },
@@ -623,23 +626,13 @@
     ],
     "currentFavorableList": [
       {
-        "id": "unemployment_rate",
-        "name": "完全失業率",
-        "category": "雇用・所得",
-        "reference": {
-          "label": "構造的失業率の目安 2.5%",
-          "value": 2.5,
-          "current": 2.4
-        }
-      },
-      {
         "id": "jobs_to_applicants_ratio",
         "name": "有効求人倍率",
         "category": "雇用・所得",
         "reference": {
           "label": "1倍＝需給均衡ライン",
           "value": 1,
-          "current": 1.19
+          "current": 1.2
         }
       },
       {
@@ -725,6 +718,16 @@
         }
       },
       {
+        "id": "unemployment_rate",
+        "name": "完全失業率",
+        "category": "雇用・所得",
+        "reference": {
+          "label": "構造的失業率の目安 2.5%",
+          "value": 2.5,
+          "current": 2.5
+        }
+      },
+      {
         "id": "trade_balance",
         "name": "貿易収支",
         "category": "対外",
@@ -771,7 +774,7 @@
         "reference": {
           "label": "0＝黒字・赤字の分岐",
           "value": 0,
-          "current": -4807
+          "current": -12220
         }
       }
     ],
@@ -900,6 +903,13 @@
         "text": "実質GDP成長率は現在、目安「0%＝拡大・縮小の分岐」を下回っており、注意が必要な水準です。"
       },
       {
+        "id": "unemployment_rate",
+        "name": "完全失業率",
+        "category": "雇用・所得",
+        "detail": "目安「構造的失業率の目安 2.5%」を上回っており、注意が必要な水準です。",
+        "text": "完全失業率は現在、目安「構造的失業率の目安 2.5%」を上回っており、注意が必要な水準です。"
+      },
+      {
         "id": "trade_balance",
         "name": "貿易収支",
         "category": "対外",
@@ -936,15 +946,6 @@
       }
     ],
     "surpriseFindings": [
-      {
-        "id": "new_job_openings_ratio",
-        "name": "新規求人倍率",
-        "category": "雇用・所得",
-        "z": -1.8,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.8）。",
-        "text": "新規求人倍率でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.8）。"
-      },
       {
         "id": "current_account",
         "name": "経常収支",
@@ -1055,24 +1056,24 @@
         "text": "機械受注（船舶・電力除く民需）は、直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から改善方向に転じました（転換点を通過）。"
       },
       {
-        "id": "housing_starts",
-        "name": "新設住宅着工戸数",
-        "category": "景気",
-        "favorable": false,
+        "id": "new_job_openings_ratio",
+        "name": "新規求人倍率",
+        "category": "雇用・所得",
+        "favorable": true,
         "flipped": true,
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-08",
-            "to": "2026-10"
+            "from": "2026-09",
+            "to": "2026-11"
           },
           "prior": {
-            "from": "2026-05",
-            "to": "2026-07"
+            "from": "2026-06",
+            "to": "2026-08"
           }
         },
-        "detail": "直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から悪化方向に転じました（転換点を通過）。",
-        "text": "新設住宅着工戸数は、直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-09〜2026-11）の傾向が、その前（2026-06〜2026-08）から改善方向に転じました（転換点を通過）。",
+        "text": "新規求人倍率は、直近（2026-09〜2026-11）の傾向が、その前（2026-06〜2026-08）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "topix",
@@ -1175,26 +1176,6 @@
         "text": "第3次産業活動指数（季節調整値）は、直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から悪化方向に転じました（転換点を通過）。"
       },
       {
-        "id": "trade_balance_customs",
-        "name": "貿易収支（通関ベース）",
-        "category": "対外",
-        "favorable": true,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-08",
-            "to": "2026-10"
-          },
-          "prior": {
-            "from": "2026-05",
-            "to": "2026-07"
-          }
-        },
-        "detail": "直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から改善方向に転じました（転換点を通過）。",
-        "text": "貿易収支（通関ベース）は、直近（2026-08〜2026-10）の傾向が、その前（2026-05〜2026-07）から改善方向に転じました（転換点を通過）。"
-      },
-      {
         "id": "machinery_orders_mom",
         "name": "機械受注（船舶・電力除く民需・前月比）",
         "category": "景気",
@@ -1233,6 +1214,26 @@
         },
         "detail": "直近（2026-08〜2026-10）は改善方向ですが、その前（2026-05〜2026-07）と比べて勢いが4%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。",
         "text": "消費者信頼感（OECD総合指標・日本）は直近（2026-08〜2026-10）改善方向ですが、その前（2026-05〜2026-07）と比べて勢いが4%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。"
+      },
+      {
+        "id": "trade_balance_customs",
+        "name": "貿易収支（通関ベース）",
+        "category": "対外",
+        "favorable": false,
+        "flipped": false,
+        "proximity": 86,
+        "period": {
+          "recent": {
+            "from": "2026-09",
+            "to": "2026-11"
+          },
+          "prior": {
+            "from": "2026-06",
+            "to": "2026-08"
+          }
+        },
+        "detail": "直近（2026-09〜2026-11）は悪化方向ですが、その前（2026-06〜2026-08）と比べて勢いが14%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。",
+        "text": "貿易収支（通関ベース）は直近（2026-09〜2026-11）悪化方向ですが、その前（2026-06〜2026-08）と比べて勢いが14%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。"
       },
       {
         "id": "nikkei225",
@@ -1298,8 +1299,8 @@
     "recoverySignal": null,
     "recessionSignal": null,
     "leadingRecoverySignal": {
-      "active": false,
-      "count": 2,
+      "active": true,
+      "count": 3,
       "total": 4,
       "items": [
         {
@@ -1315,7 +1316,7 @@
         {
           "id": "new_job_openings_ratio",
           "name": "新規求人倍率",
-          "contributing": false
+          "contributing": true
         },
         {
           "id": "nikkei225",
@@ -1323,11 +1324,11 @@
           "contributing": true
         }
       ],
-      "text": "先行指標とされる4指標（機械受注（船舶・電力除く民需）・新設住宅着工戸数・新規求人倍率・日経平均株価）のうち、同時に改善方向にあるのは2件にとどまり、明確な回復の兆しは見られません。 先行指標のみで構成しているため、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
+      "text": "内閣府が先行指数の構成系列として認定する概念に対応する4指標（機械受注（船舶・電力除く民需）・新設住宅着工戸数・新規求人倍率・日経平均株価）のうち3件が同時に改善方向にあり、景気回復の兆しを示唆するシグナルが重なっています。 先行指標のみで構成しているため、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
     },
     "leadingRecessionSignal": {
       "active": false,
-      "count": 2,
+      "count": 1,
       "total": 4,
       "items": [
         {
@@ -1343,7 +1344,7 @@
         {
           "id": "new_job_openings_ratio",
           "name": "新規求人倍率",
-          "contributing": true
+          "contributing": false
         },
         {
           "id": "nikkei225",
@@ -1351,7 +1352,7 @@
           "contributing": false
         }
       ],
-      "text": "先行指標とされる4指標（機械受注（船舶・電力除く民需）・新設住宅着工戸数・新規求人倍率・日経平均株価）のうち、同時に悪化方向にあるのは2件にとどまり、明確な後退の兆しは見られません。 先行指標のみで構成しているため、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
+      "text": "先行指標とされる4指標（機械受注（船舶・電力除く民需）・新設住宅着工戸数・新規求人倍率・日経平均株価）のうち、同時に悪化方向にあるのは1件にとどまり、明確な後退の兆しは見られません。 先行指標のみで構成しているため、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
     }
   },
   "indicators": [
@@ -7772,7 +7773,7 @@
         }
       },
       "releaseSchedule": "国土交通省が対象月の翌月末ごろに公表。",
-      "nextRelease": "2026-12-30",
+      "nextRelease": "2027-02-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -7781,12 +7782,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 59542,
+          "t": "2026-11",
+          "value": 62552,
           "provisional": false
         },
-        "changeFromPrev": 60,
-        "changeFromYearAgo": -6181,
+        "changeFromPrev": 3010,
+        "changeFromYearAgo": 2385,
         "min": {
           "t": "2025-05",
           "value": 46153
@@ -7795,7 +7796,7 @@
           "t": "1987-11",
           "value": 151802
         },
-        "count": 526,
+        "count": 527,
         "start": "1983-01"
       },
       "points": [
@@ -9902,6 +9903,10 @@
         {
           "t": "2026-10",
           "value": 59542
+        },
+        {
+          "t": "2026-11",
+          "value": 62552
         }
       ]
     },
@@ -14210,7 +14215,7 @@
         }
       },
       "releaseSchedule": "総務省統計局が対象月の翌月末（月末最終営業日）8:30に公表。有効求人倍率と同日発表。",
-      "nextRelease": "2026-12-30",
+      "nextRelease": "2027-02-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -14219,12 +14224,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 2.4,
+          "t": "2026-11",
+          "value": 2.5,
           "provisional": false
         },
-        "changeFromPrev": 0,
-        "changeFromYearAgo": -0.2,
+        "changeFromPrev": 0.1,
+        "changeFromYearAgo": -0.1,
         "min": {
           "t": "1968-11",
           "value": 1
@@ -14233,7 +14238,7 @@
           "t": "2002-06",
           "value": 5.5
         },
-        "count": 886,
+        "count": 887,
         "start": "1953-01"
       },
       "points": [
@@ -17780,6 +17785,10 @@
         {
           "t": "2026-10",
           "value": 2.4
+        },
+        {
+          "t": "2026-11",
+          "value": 2.5
         }
       ]
     },
@@ -17863,7 +17872,7 @@
         }
       },
       "releaseSchedule": "厚生労働省が対象月の翌月末ごろ8:30に公表（完全失業率と同日）。",
-      "nextRelease": "2026-12-30",
+      "nextRelease": "2027-02-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -17872,12 +17881,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 1.19,
+          "t": "2026-11",
+          "value": 1.2,
           "provisional": false
         },
-        "changeFromPrev": 0,
-        "changeFromYearAgo": 0,
+        "changeFromPrev": 0.01,
+        "changeFromYearAgo": 0.01,
         "min": {
           "t": "2009-08",
           "value": 0.42
@@ -17886,7 +17895,7 @@
           "t": "1973-11",
           "value": 1.93
         },
-        "count": 766,
+        "count": 767,
         "start": "1963-01"
       },
       "points": [
@@ -20953,6 +20962,10 @@
         {
           "t": "2026-10",
           "value": 1.19
+        },
+        {
+          "t": "2026-11",
+          "value": 1.2
         }
       ]
     },
@@ -21030,7 +21043,7 @@
         }
       },
       "releaseSchedule": "厚生労働省が対象月の翌月末ごろ8:30に公表（有効求人倍率・完全失業率と同日）。",
-      "nextRelease": "2026-12-30",
+      "nextRelease": "2027-02-01",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "統計ダッシュボード（e-Stat）",
@@ -21039,12 +21052,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": 2.09,
+          "t": "2026-11",
+          "value": 2.16,
           "provisional": false
         },
-        "changeFromPrev": -0.1,
-        "changeFromYearAgo": -0.03,
+        "changeFromPrev": 0.07,
+        "changeFromYearAgo": 0.02,
         "min": {
           "t": "2009-05",
           "value": 0.76
@@ -21053,7 +21066,7 @@
           "t": "2019-04",
           "value": 2.49
         },
-        "count": 766,
+        "count": 767,
         "start": "1963-01"
       },
       "points": [
@@ -24120,6 +24133,10 @@
         {
           "t": "2026-10",
           "value": 2.09
+        },
+        {
+          "t": "2026-11",
+          "value": 2.16
         }
       ]
     },
@@ -33286,7 +33303,7 @@
         }
       },
       "releaseSchedule": "日本銀行が毎営業日、17時時点の実勢レートを翌営業日にかけて公表・更新。",
-      "nextRelease": "2026-12-25",
+      "nextRelease": "2026-12-28",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "日本銀行 時系列統計データ検索サイト",
@@ -33295,12 +33312,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-22",
-          "value": 161.53,
+          "t": "2026-12-23",
+          "value": 161.73,
           "provisional": false
         },
-        "changeFromPrev": -0.21,
-        "changeFromYearAgo": 4.04,
+        "changeFromPrev": 0.2,
+        "changeFromYearAgo": 5.65,
         "min": {
           "t": "2016-08-18",
           "value": 100.03
@@ -33309,7 +33326,7 @@
           "t": "2026-07-28",
           "value": 163.79
         },
-        "count": 2680,
+        "count": 2681,
         "start": "2016-01-04"
       },
       "points": [
@@ -44032,6 +44049,10 @@
         {
           "t": "2026-12-22",
           "value": 161.53
+        },
+        {
+          "t": "2026-12-23",
+          "value": 161.73
         }
       ]
     },
@@ -64782,7 +64803,7 @@
         }
       },
       "releaseSchedule": "財務省が対象月の翌月中旬〜下旬（17〜22日ごろ）8:50に速報を公表。",
-      "nextRelease": "2026-12-25",
+      "nextRelease": "2027-01-20",
       "nextReleaseKind": "estimate",
       "source": {
         "provider": "財務省 貿易統計",
@@ -64791,12 +64812,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10",
-          "value": -4807,
+          "t": "2026-11",
+          "value": -12220,
           "provisional": true
         },
-        "changeFromPrev": 834,
-        "changeFromYearAgo": -1788,
+        "changeFromPrev": -7227,
+        "changeFromYearAgo": -14832,
         "min": {
           "t": "2023-01",
           "value": -35389
@@ -64805,7 +64826,7 @@
           "t": "2007-09",
           "value": 16087
         },
-        "count": 574,
+        "count": 575,
         "start": "1979-01"
       },
       "points": [
@@ -67103,7 +67124,11 @@
         },
         {
           "t": "2026-10",
-          "value": -4807,
+          "value": -4993
+        },
+        {
+          "t": "2026-11",
+          "value": -12220,
           "provisional": true
         }
       ]

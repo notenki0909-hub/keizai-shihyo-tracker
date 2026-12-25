@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:50:17.525Z",
+ "generatedAt": "2026-12-25T07:47:29.374Z",
  "retentionDays": 365,
  "releases": {
   "ppi_yoy": [
@@ -143,6 +143,13 @@
     "value": 59542,
     "kind": "detected",
     "prev": 59482
+   },
+   {
+    "date": "2026-12-25",
+    "t": "2026-11",
+    "value": 62552,
+    "kind": "detected",
+    "prev": 59542
    }
   ],
   "unemployment_rate": [
@@ -164,6 +171,13 @@
     "date": "2026-12-01",
     "t": "2026-10",
     "value": 2.4,
+    "kind": "detected",
+    "prev": 2.4
+   },
+   {
+    "date": "2026-12-25",
+    "t": "2026-11",
+    "value": 2.5,
     "kind": "detected",
     "prev": 2.4
    }
@@ -189,6 +203,13 @@
     "value": 1.19,
     "kind": "detected",
     "prev": 1.19
+   },
+   {
+    "date": "2026-12-25",
+    "t": "2026-11",
+    "value": 1.2,
+    "kind": "detected",
+    "prev": 1.19
    }
   ],
   "new_job_openings_ratio": [
@@ -212,6 +233,13 @@
     "value": 2.09,
     "kind": "detected",
     "prev": 2.19
+   },
+   {
+    "date": "2026-12-25",
+    "t": "2026-11",
+    "value": 2.16,
+    "kind": "detected",
+    "prev": 2.09
    }
   ],
   "monetary_base_yoy": [
@@ -506,6 +534,14 @@
     "value": -4807,
     "kind": "detected",
     "prev": -5641,
+    "provisional": true
+   },
+   {
+    "date": "2026-12-25",
+    "t": "2026-11",
+    "value": -12220,
+    "kind": "detected",
+    "prev": -4993,
     "provisional": true
    }
   ],
